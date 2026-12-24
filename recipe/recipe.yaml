@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-git
-  version: "1.1.0"
+  version: "1.1.1"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_git-${{ version }}.tar.gz
-  sha256: 4b7484e4284a4a7cb4dd0492ad336cb86c66d441dfaead2cfabe27291dec0c8d
+  sha256: ac2c798df6906d244a76029cf4769c85ef4f11558bc102a2fea7eb253ef32c7f
 
 build:
   noarch: python
